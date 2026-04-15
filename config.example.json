@@ -1,0 +1,15 @@
+{
+  "source": {
+    "url": "https://source-shop.example.com",
+    "clientId": "INTEGRATION_ACCESS_KEY",
+    "clientSecret": "INTEGRATION_SECRET"
+  },
+  "target": {
+    "url": "https://target-shop.example.com",
+    "clientId": "INTEGRATION_ACCESS_KEY",
+    "clientSecret": "INTEGRATION_SECRET"
+  },
+  "batchSize": 50,
+  "mediaUploadConcurrency": 5,
+  "salesChannelIds": ["uuid-of-sales-channel-1", "uuid-of-sales-channel-2"]
+}
